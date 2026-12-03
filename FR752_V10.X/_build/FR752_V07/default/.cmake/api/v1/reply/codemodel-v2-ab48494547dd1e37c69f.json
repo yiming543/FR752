@@ -1,0 +1,70 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "FR752_V07_default_project",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "FR752_V07_default_default_XC8_compile::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-FR752_V07_default_default_XC8_compile-96508bf4ca2398831eb2.json",
+					"name" : "FR752_V07_default_default_XC8_compile",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "FR752_V07_default_image_3jCG1llZ::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-FR752_V07_default_image_3jCG1llZ-df15be627a9d3a09621e.json",
+					"name" : "FR752_V07_default_image_3jCG1llZ",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/yiming/00work/FR752_V09.X/_build/FR752_V07/default",
+		"source" : "D:/yiming/00work/FR752_V09.X/cmake/FR752_V07/default"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}
