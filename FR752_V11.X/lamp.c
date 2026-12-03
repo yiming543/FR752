@@ -34,23 +34,10 @@ void lamp(uint8_t *data) {
         POS_ON();
         break;
 
-      case eLobeamNightP:
-        POS_ON();
-        break;
-      case eLobeamNightN:
-        POS_ON();
-        break;
       case eAutoNightP:
         POS_ON();
         break;
       case eAutoNightN:
-        POS_ON();
-        break;
-
-      case eLobeamDayP:
-        POS_ON();
-        break;
-      case eLobeamDayN:
         POS_ON();
         break;
       case eAutoDayP:
@@ -58,6 +45,19 @@ void lamp(uint8_t *data) {
         break;
       case eAutoDayN:
         DRL_ON();
+        break;
+
+      case eLobeamNightP:
+        POS_ON();
+        break;
+      case eLobeamNightN:
+        POS_ON();
+        break;
+      case eLobeamDayP:
+        POS_ON();
+        break;
+      case eLobeamDayN:
+        POS_ON();
         break;
 
       default:
